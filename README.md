@@ -6,7 +6,7 @@
 
 Building web applications and learning how software, networks and systems work.
 
-[Website](https://www.afthyir.co.uk/) · [GitHub](https://github.com/afthyir)
+[Website](https://www.afthyir.co.uk/)
 
 </div>
 
