@@ -1,27 +1,64 @@
 # Afthy Irshath
 
-Full-Stack Developer &amp; Cybersecurity. Secure systems engineering. Stack: JavaScript, TypeScript, Python, Next.js, CSS.
+Full-Stack Developer & Cybersecurity Student. Secure systems engineering. Stack: JavaScript, TypeScript, Python, Next.js, CSS.
 
 <a href="https://github.com/afthyir">GitHub</a> · <a href="https://www.afthyir.co.uk/">Website</a>
 
 ## Now
 
-Right now I'm working on **[rbac-session-auditor](https://github.com/afthyir/rbac-session-auditor)**: Role-based access control for Next.js, done the careful way. Every request is checked against a Supabase login and a Redis session whitelist, three roles are enforced, and every denied attempt or session change lands in an audit log.
+Right now I'm working on **[Uneaver](https://github.com/afthyir/Uneaver)**: an open-source browser extension that keeps Instagram Reels, TikTok and YouTube Shorts playing when you switch tabs or windows. It runs 100% locally with zero tracking, analytics or external requests.
+
+I'm also working on many other projects alongside it. You can find them all on my [website](https://www.afthyir.co.uk/).
 
 ## Selected work
 
 <table>
-<thead><tr><th align="left">Project</th><th align="left">What it does</th><th align="left">Stack</th><th align="right">Stars</th></tr></thead>
+<thead><tr><th align="left">Project</th><th align="left">What it does</th><th align="left">Stack</th></tr></thead>
 <tbody>
-<tr><td align="left"><a href="https://github.com/afthyir/rbac-session-auditor">rbac-session-auditor</a></td><td align="left">Role-based access control for Next.js, done the careful way. Every request is checked against a Supabase login and a Redis session whitelist, three roles are enforced, and every denied attempt or session change lands in an audit log</td><td align="left">TypeScript</td><td align="right">0</td></tr>
-<tr><td align="left"><a href="https://github.com/afthyir/afthyir">afthyir</a></td><td align="left">No description yet.</td><td align="left">—</td><td align="right">0</td></tr>
+<tr><td align="left"><a href="https://github.com/afthyir/rbac-session-auditor">rbac-session-auditor</a></td><td align="left">Role-based access control for Next.js, done the careful way. Every request is checked against a Supabase login and a Redis session whitelist, three roles are enforced, and every denied attempt or session change lands in an audit log</td><td align="left">TypeScript</td></tr>
+<tr><td align="left"><a href="https://github.com/afthyir/Uneaver">Uneaver</a></td><td align="left">Open-source browser extension that keeps Instagram Reels, TikTok and YouTube Shorts playing when you switch tabs or windows. Runs 100% locally with zero tracking</td><td align="left">JavaScript</td></tr>
+<tr><td align="left"><a href="https://converter.afthyir.co.uk">Converter</a></td><td align="left">Private file converter that runs entirely in your browser. Images, PDFs, audio, video and documents are converted on your own device, so nothing is ever uploaded</td><td align="left">JavaScript, WebAssembly</td></tr>
+<tr><td align="left"><a href="https://www.afthyir.co.uk/">Journexi</a></td><td align="left">Live UK bus, Tube, tram and train departures on an interactive map, as an installable PWA</td><td align="left">JavaScript, Node.js</td></tr>
 </tbody>
 </table>
 
+Many other projects are in the works. Follow along on [GitHub](https://github.com/afthyir).
+
 ## Stack
 
-TypeScript, JavaScript, CSS, HTML, PLpgSQL.
+**Frontend**<br>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000" alt="JavaScript">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+
+**Backend & Runtime**<br>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+
+**Databases & Storage**<br>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=000000" alt="Supabase">
+
+**Deployment & Infrastructure**<br>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+<img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway">
+
+**Artificial Intelligence**<br>
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
+<img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+
+**Systems & Development**<br>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=000000" alt="Linux">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+
+## Learning
+
+Cybersecurity courses from Harvard and Cisco, building a strong foundation early.
 
 ---
 
-<sub>3 public repositories · 0 stars · 75 contributions in the last year · Case File by <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=afthyir">GitSkins</a></sub>
+<sub>Want to get in touch? contact@afthyir.co.uk</sub>
