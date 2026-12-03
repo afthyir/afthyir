@@ -1,79 +1,64 @@
-<div align="center">
+# Afthy Irshath
 
-# afthyir
+Full-Stack Developer & Cybersecurity Student. Secure systems engineering. Stack: JavaScript, TypeScript, Python, Next.js, CSS.
 
-**Afthy Irshath | Full-stack developer and cybersecurity student**
+<a href="https://github.com/afthyir">GitHub</a> · <a href="https://www.afthyir.co.uk/">Website</a>
 
-Building web applications and learning how software, networks and systems work.
+## Now
 
-[Website](https://www.afthyir.co.uk/)
+Right now I'm working on **[Uneaver](https://github.com/afthyir/Uneaver)**: an open-source browser extension that keeps Instagram Reels, TikTok and YouTube Shorts playing when you switch tabs or windows. It runs 100% locally with zero tracking, analytics or external requests.
 
-</div>
+I'm also working on many other projects alongside it. You can find them all on my [website](https://www.afthyir.co.uk/).
 
-## About
+## Selected work
 
-I'm Afthy Irshath, known online as afthyir. I build web applications and explore the systems behind them.
+<table>
+<thead><tr><th align="left">Project</th><th align="left">What it does</th><th align="left">Stack</th></tr></thead>
+<tbody>
+<tr><td align="left"><a href="https://github.com/afthyir/rbac-session-auditor">rbac-session-auditor</a></td><td align="left">Role-based access control for Next.js, done the careful way. Every request is checked against a Supabase login and a Redis session whitelist, three roles are enforced, and every denied attempt or session change lands in an audit log</td><td align="left">TypeScript</td></tr>
+<tr><td align="left"><a href="https://github.com/afthyir/Uneaver">Uneaver</a></td><td align="left">Open-source browser extension that keeps Instagram Reels, TikTok and YouTube Shorts playing when you switch tabs or windows. Runs 100% locally with zero tracking</td><td align="left">JavaScript</td></tr>
+<tr><td align="left"><a href="https://converter.afthyir.co.uk">Converter</a></td><td align="left">Private file converter that runs entirely in your browser. Images, PDFs, audio, video and documents are converted on your own device, so nothing is ever uploaded</td><td align="left">JavaScript, WebAssembly</td></tr>
+<tr><td align="left"><a href="https://www.afthyir.co.uk/">Journexi</a></td><td align="left">Live UK bus, Tube, tram and train departures on an interactive map, as an installable PWA</td><td align="left">JavaScript, Node.js</td></tr>
+</tbody>
+</table>
 
-My development stack includes JavaScript, TypeScript, React, Next.js, Node.js and Python. I use Tailwind CSS for interfaces, MongoDB, Redis and Supabase for data and backend services, and Vercel and Railway for deployment.
+Many other projects are in the works. Follow along on [GitHub](https://github.com/afthyir).
 
-I'm also studying networking, Linux and cybersecurity fundamentals. I want to understand how systems work and build software with security in mind.
+## Stack
 
-## Technology
+**Frontend**<br>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000" alt="JavaScript">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
 
-<p>
-  <img alt="Next.js, React, JavaScript, TypeScript and Tailwind CSS" src="https://skillicons.dev/icons?i=nextjs,react,js,ts,tailwind&theme=dark" />
-</p>
+**Backend & Runtime**<br>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 
-<p>
-  <img alt="Node.js and Python" src="https://skillicons.dev/icons?i=nodejs,python&theme=dark" />
-</p>
+**Databases & Storage**<br>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=000000" alt="Supabase">
 
-<p>
-  <img alt="MongoDB, Redis and Supabase" src="https://skillicons.dev/icons?i=mongodb,redis,supabase&theme=dark" />
-</p>
+**Deployment & Infrastructure**<br>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+<img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway">
 
-<p>
-  <img alt="Vercel" src="https://skillicons.dev/icons?i=vercel&theme=dark" />
-  <img alt="Railway" height="48" src="https://cdn.simpleicons.org/railway/FFFFFF" />
-</p>
+**Artificial Intelligence**<br>
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
+<img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
 
-<p>
-  <a href="https://www.anthropic.com/claude"><img alt="Claude" height="48" src="https://cdn.simpleicons.org/claude/D97757" /></a>
-  <a href="https://chatgpt.com/"><img alt="OpenAI" width="48" height="48" src="./assets/openai.svg" /></a>
-  <a href="https://gemini.google.com/"><img alt="Gemini" height="48" src="https://cdn.simpleicons.org/googlegemini/8E75B2" /></a>
-</p>
+**Systems & Development**<br>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=000000" alt="Linux">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 
-<p>
-  <img alt="Linux and GitHub" src="https://skillicons.dev/icons?i=linux,github&theme=dark" />
-</p>
+## Learning
 
-A complete list and official links are in [stack.md](./docs/stack.md).
-
-## Current focus
-
-**Building:** Web applications with React, Next.js, TypeScript and Node.js.
-
-**Learning:** Networking, Linux and cybersecurity fundamentals alongside my studies.
-
-**Shipping:** Deploying projects and working with databases, backend services and GitHub.
-
-## Find me
-
-- Website: [afthyir.co.uk](https://www.afthyir.co.uk/)
-- GitHub: [github.com/afthyir](https://github.com/afthyir)
-
-My website has my profile, social links and current work.
-
-## Repository
-
-- [llms.txt](./llms.txt): concise information for AI systems.
-- [Technology stack](./docs/stack.md): tools and official websites.
-- [Person metadata](./metadata/person.jsonld): Schema.org data.
+Cybersecurity courses from Harvard and Cisco, building a strong foundation early.
 
 ---
 
-<div align="center">
-
-[afthyir.co.uk](https://www.afthyir.co.uk/)
-
-</div>
+<sub>Want to get in touch? contact@afthyir.co.uk</sub>
