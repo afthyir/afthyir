@@ -1,6 +1,6 @@
 # Afthy Irshath
 
-Full-Stack Developer & Cybersecurity Student. Secure systems engineering. Stack: JavaScript, TypeScript, Python, Next.js, CSS.
+Full-Stack Developer & Cybersecurity Student. Secure systems engineering.
 
 <a href="https://github.com/afthyir">GitHub</a> · <a href="https://www.afthyir.co.uk/">Website</a>
 
