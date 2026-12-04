@@ -2,8 +2,6 @@
 
 Full-Stack Developer & Cybersecurity Student. Secure systems engineering.
 
-<a href="https://github.com/afthyir">GitHub</a> · <a href="https://www.afthyir.co.uk/">Website</a>
-
 ## Now
 
 Right now I'm working on **[Uneaver](https://github.com/afthyir/Uneaver)**: an open-source browser extension that keeps Instagram Reels, TikTok and YouTube Shorts playing when you switch tabs or windows. It runs 100% locally with zero tracking, analytics or external requests.
