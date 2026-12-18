@@ -2,6 +2,9 @@
 
 Full-Stack Developer & Cybersecurity Student. Secure systems engineering.
 
+## Organisation
+Created **[Eirodian](https://www.eirodian.com/)** an independent organization bringing creators and developers together to build software, tools, and open-source projects from first sketch to shipped product.
+
 ## Now
 
 Right now I'm working on **[Thornwatch](https://thornwatch.eirodian.com/)**: a continuous security ecosystem designed to detect vulnerabilities across websites, APIs, cloud infrastructure, and codebases. It combines static analysis (SAST), safe DAST probing, and supply-chain tracking with automated compliance mapping (OWASP, SOC 2, ISO 27001) and AI remediation guidance.
