@@ -2,7 +2,7 @@
 
 Full-Stack Developer & Cybersecurity Student. Secure systems engineering.
 
-## <img src="https://eirodian.com/favicon.ico" width="24" height="24" align="absmiddle" alt="Eirodian" /> Organisation
+## <img src="https://eirodian.com/favicon-96x96.png" width="24" height="24" align="absmiddle" alt="Eirodian" /> Organisation
 Created **[Eirodian](https://eirodian.com)**, an independent organization bringing creators and developers together to build software, tools, and open-source projects from first sketch to shipped product.
 
 ## Now
