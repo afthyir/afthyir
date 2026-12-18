@@ -4,9 +4,7 @@ Full-Stack Developer & Cybersecurity Student. Secure systems engineering.
 
 ## Now
 
-Right now I'm working on **[Uneaver](https://github.com/afthyir/Uneaver)**: an open-source browser extension that keeps Instagram Reels, TikTok and YouTube Shorts playing when you switch tabs or windows. It runs 100% locally with zero tracking, analytics or external requests.
-
-I'm also working on many other projects alongside it. You can find them all on my [website](https://www.afthyir.co.uk/).
+Right now I'm working on **[Thornwatch](https://thornwatch.eirodian.com/)**: a continuous security ecosystem designed to detect vulnerabilities across websites, APIs, cloud infrastructure, and codebases. It combines static analysis (SAST), safe DAST probing, and supply-chain tracking with automated compliance mapping (OWASP, SOC 2, ISO 27001) and AI remediation guidance.
 
 ## Selected work
 
